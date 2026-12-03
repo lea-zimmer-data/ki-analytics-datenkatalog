@@ -88,7 +88,7 @@ render.yaml             Blueprint für Render
 
 ## Ehrliche Einordnung
 
-- **Dies ist ein Prototyp.** Der Katalog ist ein Grundgerüst: Karten, Texte, Rollen und Regeln müssen für den eigenen Einsatz erweitert und angepasst werden. Der Chat ist ein Machbarkeitsnachweis, kein fertiges Produkt. In einer Firma würde die BI oder IT den Anschluss einmal einrichten, der Server müsste dauerhaft laufen, und der Chat-Anbieter ist austauschbar.
+- **Dies ist ein Prototyp.** Der Katalog ist ein Grundgerüst: Karten, Texte, Rollen und Regeln müssen für den eigenen Einsatz erweitert und angepasst werden.
 - **Der Chat ist ein Machbarkeitsnachweis, kein fertiges Produkt.** In einer Firma würde die BI oder IT den Anschluss einmal einrichten, der Server müsste dauerhaft laufen, und der Chat-Anbieter ist austauschbar.
 - **Die Websuche lässt sich im privaten Konto nicht verlässlich abschalten.** Im Test hat der Chat ohne Vorgabe zusätzlich im Web gesucht. Mit dem Zusatz "Antworte nur aus dem KI-Katalog" hat er nur den Katalog genutzt. In einem Unternehmen schaltet die Administration die Websuche ab, dann antwortet der Chat nur aus den angeschlossenen internen Quellen.
 - **Der Katalog liefert keine Live-Zahlen.** Er erklärt Zahlen. Die Werte stehen als Beispiel auf den Karten und stammen aus den Beispieldaten.
